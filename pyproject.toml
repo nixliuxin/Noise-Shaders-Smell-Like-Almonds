@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "noise-shaders-smells-like-almonds"
+name = "noise-shaders-smell-like-almonds"
 version = "0.1.0"
 description = "A complete set of procedural noise shaders, inspired by Cinema 4D and Redshift. In numpy and as Blender shader nodes."
 readme = "README.md"
@@ -14,7 +14,7 @@ dependencies = ["numpy"]
 keywords = ["noise", "procedural", "shader", "blender", "cycles", "texture"]
 
 [project.urls]
-Homepage = "https://github.com/nixliuxin/Noise-Shaders-Smells-Like-Almonds"
+Homepage = "https://github.com/nixliuxin/Noise-Shaders-Smell-Like-Almonds"
 
 [project.optional-dependencies]
 images = ["pillow"]

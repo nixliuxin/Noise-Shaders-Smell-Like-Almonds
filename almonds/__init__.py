@@ -1,4 +1,4 @@
-"""Noise Shaders: Smells Like Almonds.
+"""Noise Shaders Smell Like Almonds.
 
 Procedural noise in three sets, each a module with evaluate(points, **settings) for numpy:
 

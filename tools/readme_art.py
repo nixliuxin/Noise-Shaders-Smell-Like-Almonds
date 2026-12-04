@@ -82,14 +82,14 @@ def banner_field(w, h, ss=2):
 
 
 def banner(theme, fonts, field):
-    """The repo's title as a two-tier lockup, "Noise Shaders" over "Smells Like Almonds", the description under it and
+    """The repo's title as a two-tier lockup, "Noise Shaders" over "Smell Like Almonds", the description under it and
     the footer on the bottom margin."""
     w, h = field.shape[1], field.shape[0]
     img = mix(theme, field)
     d = ImageDraw.Draw(img)
     m, big, second, sub = 72, 120, 72, 27
     d.text((m - 6, 252), "Noise Shaders", fill=theme["fg"], font=font(fonts, "display", big), anchor="ls")
-    d.text((m - 2, 252 + 90), "Smells Like Almonds", fill=theme["fg"], font=font(fonts, "display_italic", second),
+    d.text((m - 2, 252 + 90), "Smell Like Almonds", fill=theme["fg"], font=font(fonts, "display_italic", second),
            anchor="ls")
     d.text((m, 446), "A complete set of procedural noise shaders,", fill=theme["fg"], font=font(fonts, "sans", sub),
            anchor="ls")

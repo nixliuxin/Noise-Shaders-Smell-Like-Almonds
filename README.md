@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.jpg">
-  <img alt="Noise Shaders: Smells Like Almonds. A complete set of procedural noise shaders, inspired by Cinema 4D and Redshift." src="docs/banner-light.jpg">
+  <img alt="Noise Shaders Smell Like Almonds. A complete set of procedural noise shaders, inspired by Cinema 4D and Redshift." src="docs/banner-light.jpg">
 </picture>
 
 <p align="center">
@@ -29,7 +29,7 @@ Cinema 4D, and its noises, with names like Buya, Hama, Poxo and Zada, are still 
 noises too.
 
 More than twenty years on, the names are known to every Cinema 4D artist, but the noises never existed anywhere else.
-This repo is a tribute to that set, and carries its name.
+This repo is a tribute to that set, and its name is a nod to the original.
 
 ## The Sets
 
@@ -51,8 +51,8 @@ Each type is one short function, and every table comes from the seed, so the alg
 Python 3.9 or later. numpy is the only dependency; Pillow is needed to write images.
 
 ```
-git clone https://github.com/nixliuxin/Noise-Shaders-Smells-Like-Almonds
-cd Noise-Shaders-Smells-Like-Almonds
+git clone https://github.com/nixliuxin/Noise-Shaders-Smell-Like-Almonds
+cd Noise-Shaders-Smell-Like-Almonds
 pip install .
 ```
 
